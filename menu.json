@@ -1,0 +1,64 @@
+{
+  "headline": "FAMILIA TV",
+  "menu": [
+    {
+      "icon": "home",
+      "label": "Início",
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "color": "msx-glass"
+        },
+        "items": [
+          {
+            "title": "Vídeo Teste",
+            "label": "MP4",
+            "image": "https://msx.benzac.de/media/logo.png",
+            "action": "video:http://msx.benzac.de/media/video1.mp4"
+          }
+        ]
+      }
+    },
+    {
+      "icon": "movie",
+      "label": "Filmes",
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "color": "msx-glass"
+        },
+        "items": []
+      }
+    },
+    {
+      "icon": "live_tv",
+      "label": "Séries",
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "color": "msx-glass"
+        },
+        "items": []
+      }
+    },
+    {
+      "icon": "settings",
+      "label": "Minha Conta",
+      "data": {
+        "type": "pages",
+        "items": [
+          {
+            "title": "FAMILIA TV • v1.0",
+            "text": "Catálogo personalizado no Media Station X."
+          }
+        ]
+      }
+    }
+  ]
+}
