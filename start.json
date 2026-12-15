@@ -1,0 +1,5 @@
+{
+  "name": "FAMILIA TV",
+  "version": "1.0.0",
+  "parameter": "menu:{PREFIX}{SERVER}/meu-app-msx/menu.json"
+}
